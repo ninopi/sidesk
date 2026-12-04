@@ -17,7 +17,8 @@ Windows 10 e 11 · **Firmato digitalmente, editore verificato**
 - Audio e chat durante la sessione
 - Più monitor
 - Accesso non presidiato
-- Sessione cifrata da punto a punto
+- Sessione protetta da cifratura post-quantistica, da punto a punto
+- Area clienti con la mappa dei tuoi PC: chi è acceso e chi sta lavorando
 
 ## Parti subito
 
@@ -29,9 +30,11 @@ Windows 10 e 11 · **Firmato digitalmente, editore verificato**
 
 ## Free e piani a pagamento
 
-**SIDesk Free è il piano base per uso personale e non commerciale.** Il trasferimento file è una funzione dei piani a pagamento, **a partire da 5,50 €/mese + IVA** (Individual: 66 € all'anno, pagamento annuale). Su ogni piano a pagamento puoi usare **il tuo logo**. Confronto completo dei piani sul [sito ufficiale](https://www.sideskremote.com/#prezzi).
+**SIDesk Free è il piano base per uso personale e non commerciale.** Il trasferimento file è una funzione dei piani a pagamento, **a partire da 7,17 €/mese + IVA** (Individual: 86 € all'anno, pagamento annuale). Su ogni piano a pagamento puoi usare **il tuo logo**. Confronto completo dei piani sul [sito ufficiale](https://www.sideskremote.com/#prezzi).
 
 **Offerta di lancio: tutte le funzioni a pagamento gratis fino al 31 gennaio 2027**, anche per uso professionale. La promozione termina in quella data.
+
+**−30% sul primo acquisto** per chi crea l'account SIDesk entro il 31 gennaio 2027: Individual a **60 € il primo anno** (5 €/mese + IVA) invece di 86 €. Lo sconto si usa alla fine della prova, senza codici.
 
 Consulta le [Condizioni d'uso](https://www.sideskremote.com/condizioni.html) e l'[Informativa privacy](https://www.sideskremote.com/privacy.html).
 
